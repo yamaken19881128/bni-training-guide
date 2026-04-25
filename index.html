@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BNI トレーニング受講ガイド</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <style>
+    :root { --red:#C8102E; --dark:#1a1a1a; --gold:#D4A017; --light:#f5f0e8; --gray:#6b6b6b; --border:#ddd5c0; --green:#1a7a40; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--light); font-family:'Noto Sans JP',sans-serif; color:var(--dark); padding:32px 20px; }
+
+    @media print {
+      body { padding:0; background:white; }
+      .no-print { display:none !important; }
+      * { -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; }
+    }
+
+    .container { max-width:680px; margin:0 auto; }
+
+    /* ── HEADER ── */
+    .header { background:var(--red); color:white; padding:22px 32px; border:3px solid var(--dark); box-shadow:6px 6px 0 var(--dark); margin-bottom:28px; display:flex; align-items:center; gap:22px; }
+    .logo { font-family:'Bebas Neue',sans-serif; font-size:52px; line-height:1; letter-spacing:3px; border-right:2px solid rgba(255,255,255,.4); padding-right:22px; }
+    .header-sub { font-size:9px; letter-spacing:3px; opacity:.8; margin-bottom:4px; }
+    .header-title { font-family:'Bebas Neue',sans-serif; font-size:30px; letter-spacing:4px; }
+    .header-desc { font-size:11px; opacity:.75; margin-top:5px; letter-spacing:1px; }
+
+    /* ── STEP CARDS ── */
+    .step { display:flex; border:2px solid var(--dark); background:white; margin-bottom:14px; box-shadow:5px 5px 0 var(--dark); }
+
+    .step-num { width:68px; flex-shrink:0; background:var(--red); border-right:2px solid var(--dark); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; }
+    .step-num .n { font-family:'Bebas Neue',sans-serif; font-size:38px; color:white; line-height:1; }
+    .step-num .s { font-size:8px; color:rgba(255,255,255,.75); letter-spacing:2px; }
+
+    .step-num.final { background:var(--gold); border-right-color:var(--dark); }
+    .step-num.final .n { color:var(--dark); }
+    .step-num.final .s { color:rgba(26,26,26,.6); }
+
+    .step-body { padding:16px 22px; flex:1; }
+    .step-title { font-size:15px; font-weight:900; letter-spacing:1px; margin-bottom:10px; padding-bottom:8px; border-bottom:1px solid var(--border); display:flex; align-items:center; gap:8px; }
+    .step-title .icon { font-size:16px; }
+    .step-text { font-size:13px; line-height:1.9; }
+
+    .step-warn { margin-top:10px; padding:8px 12px; background:#fff0f0; border-left:3px solid var(--red); font-size:12px; color:var(--red); font-weight:700; line-height:1.6; }
+    .step-note { margin-top:10px; padding:8px 12px; background:#fffdf5; border-left:3px solid var(--gold); font-size:12px; color:var(--gray); line-height:1.6; }
+    .step-done { margin-top:10px; padding:8px 12px; background:#e8f7ee; border-left:3px solid var(--green); font-size:12px; color:var(--green); font-weight:700; line-height:1.6; }
+
+    .link-btn { display:inline-flex; align-items:center; gap:6px; margin-top:12px; padding:7px 16px; background:var(--dark); color:var(--gold); font-size:11px; font-weight:700; letter-spacing:1px; text-decoration:none; border:2px solid var(--dark); transition:all .12s; }
+    .link-btn:hover { background:var(--gold); color:var(--dark); }
+
+    .amount { display:inline-block; font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--red); letter-spacing:2px; vertical-align:middle; margin-left:4px; }
+
+    /* ── FOOTER ── */
+    .footer { margin-top:24px; background:var(--dark); color:var(--gold); padding:14px 24px; text-align:center; font-family:'Bebas Neue',sans-serif; font-size:13px; letter-spacing:4px; border:2px solid var(--dark); }
+
+    /* ── PRINT BTN ── */
+    .print-btn { display:block; margin:24px auto 0; padding:12px 36px; background:var(--red); color:white; border:2px solid var(--dark); font-family:'Noto Sans JP',sans-serif; font-size:13px; font-weight:700; letter-spacing:2px; cursor:pointer; box-shadow:4px 4px 0 var(--dark); transition:all .12s; }
+    .print-btn:hover { transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--dark); }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <div class="logo">BNI</div>
+    <div>
+      <div class="header-sub">BUSINESS NETWORK INT'L — NEW MEMBER GUIDE</div>
+      <div class="header-title">トレーニング受講ガイド</div>
+      <div class="header-desc">新メンバー向け ／ 申込から報告まで全6ステップ</div>
+    </div>
+  </div>
+
+  <!-- STEP 1 -->
+  <div class="step">
+    <div class="step-num"><div class="n">1</div><div class="s">STEP</div></div>
+    <div class="step-body">
+      <div class="step-title"><span class="icon">🗓</span>申込</div>
+      <div class="step-text">BNIトレーニングカレンダーから受講したいトレーニングを検索し、申込みを行います。</div>
+      <a class="link-btn" href="https://bni.jp/ja/events" target="_blank">▶ トレーニングカレンダーを開く</a>
+    </div>
+  </div>
+
+  <!-- STEP 2 -->
+  <div class="step">
+    <div class="step-num"><div class="n">2</div><div class="s">STEP</div></div>
+    <div class="step-body">
+      <div class="step-title"><span class="icon">💳</span>PayPal 支払い</div>
+      <div class="step-text">受講費 <span class="amount">¥2,200</span> をPayPalで支払います。</div>
+      <div class="step-warn">⚠ PayPalへの登録が完了していないと支払いができません。<br>事前にアカウント登録を済ませてください。</div>
+      <a class="link-btn" href="https://www.paypal.com/jp/webapps/mpp/account-selection" target="_blank">▶ PayPal登録ページを開く</a>
+    </div>
+  </div>
+
+  <!-- STEP 3 -->
+  <div class="step">
+    <div class="step-num"><div class="n">3</div><div class="s">STEP</div></div>
+    <div class="step-body">
+      <div class="step-title"><span class="icon">📝</span>事前準備</div>
+      <div class="step-text">MSアドオンから、各トレーニングに必要な課題を事前に完了させてください。</div>
+      <div class="step-note">💡 課題の内容はトレーニングごとに異なります。受講前に必ず確認してください。</div>
+      <a class="link-btn" href="https://www.bniglobalacademy.com/local/intellicart/view.php?id=254" target="_blank">▶ MSアドオンを開く</a>
+    </div>
+  </div>
+
+  <!-- STEP 4 -->
+  <div class="step">
+    <div class="step-num"><div class="n">4</div><div class="s">STEP</div></div>
+    <div class="step-body">
+      <div class="step-title"><span class="icon">🎓</span>受講</div>
+      <div class="step-text">トレーニングに参加します。受講形式（オンライン／対面）は申込みページに記載されています。</div>
+      <div class="step-note">💡 参加方法はお申込み時に必ずご確認ください。</div>
+    </div>
+  </div>
+
+  <!-- STEP 5 -->
+  <div class="step">
+    <div class="step-num"><div class="n">5</div><div class="s">STEP</div></div>
+    <div class="step-body">
+      <div class="step-title"><span class="icon">💻</span>BNIコネクト 入力</div>
+      <div class="step-text">受講後、BNIコネクトの <strong>CEUスリップ</strong> に該当するポイントを入力してください。</div>
+    </div>
+  </div>
+
+  <!-- STEP 6 -->
+  <div class="step">
+    <div class="step-num final"><div class="n">6</div><div class="s">STEP</div></div>
+    <div class="step-body">
+      <div class="step-title"><span class="icon">📱</span>LINEでスクショ共有</div>
+      <div class="step-text">BNIコネクトへの入力内容がわかるスクリーンショットを撮り、<strong>トレーニングLINEグループ</strong> に共有してください。</div>
+      <div class="step-done">✔ これで受講報告が完了です！お疲れさまでした。</div>
+    </div>
+  </div>
+
+  <div class="footer">GIVERS GAIN — BNI JAPAN</div>
+
+  <button class="print-btn no-print" onclick="window.print()">🖨 PDFとして印刷する</button>
+
+</div>
+</body>
+</html>
